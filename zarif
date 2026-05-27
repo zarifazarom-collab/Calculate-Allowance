@@ -1,0 +1,27 @@
+import java.util. Scanner;
+
+class F2T7Prac2Zarif { public static void main(String[ args) {
+
+Scanner sc = new Scanner(System.in);
+
+int hours; double allowance;
+
+// Input
+
+System.out.print("Enter total lecture hours: "); hours = sc.nextInt();
+
+// Selection & calculation
+
+if (hours <= 12) {
+
+allowance = hours * 100;
+
+}
+
+} else {
+
+}
+
+allowance = (12* 100) + ((hours - 12) * 50);
+
+// Output System.out.printIn("Monthly allowance is RM "+ allowance);
